@@ -21,5 +21,6 @@
     "hunkdiff": "0.24.1",
     "node-pty": "1.1.0",
     "typescript": "*"
-  }
+  },
+  "license": "MIT"
 }
